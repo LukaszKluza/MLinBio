@@ -1,0 +1,4 @@
+filename	ns	tau	n	tp	fp	fn	pr	rc	cov	mi	ru	f	s	pr_micro	rc_micro	f_micro	cov_max
+predictions_eval.csv	biological_process	0.980	564.000	10.051	40.739	19.566	0.210	0.387	1.000	40.739	19.566	0.272	45.194	0.198	0.339	0.250	1.000
+predictions_eval.csv	cellular_component	0.970	593.000	7.854	12.819	7.438	0.411	0.566	0.974	12.819	7.438	0.476	14.821	0.380	0.514	0.437	1.000
+predictions_eval.csv	molecular_function	0.960	456.000	3.080	13.362	6.254	0.207	0.410	0.989	13.362	6.254	0.275	14.753	0.187	0.330	0.239	1.000
